@@ -1,3 +1,4 @@
+
 # Real-Time Sentiment Pipeline (Starter)
 This is a starter scaffold for the Real-Time Social Media Sentiment Pipeline.
 It contains example code for:
@@ -8,6 +9,7 @@ It contains example code for:
 - Airflow DAG stub
 - Streamlit dashboard
 - Docker Compose to run local infra (Kafka, ZK, Mongo, Postgres, MLflow)
+
 
 **How to use**
 1. Inspect files and update `.env` with your credentials (Twitter, Kafka).
